@@ -1,0 +1,7 @@
+{
+  "name": "extreme-zoom-video-project",
+  "private": true,
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
